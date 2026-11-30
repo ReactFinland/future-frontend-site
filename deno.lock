@@ -1846,7 +1846,6 @@
     }
   },
   "remote": {
-    "https://bundle.deno.dev/https://deno.land/x/url_join@1.0.0/mod.ts": "a1eb7b5984fccc94bab744ede34b9cad4e9c70ff96e5c681e519c507c7d8dd2d",
     "https://cdn.jsdelivr.net/npm/@highlightjs/cdn-assets@11.3.1/es/core.min.js": "3d0e47d13c5d9890826e6ff75648ad01f778708c3d88d0b51d7cec3cbd450d79",
     "https://cdn.jsdelivr.net/npm/highlight.js@11.3.1/es/languages/bash.js": "be7fbc864def78c082183f74c706caba43c2e2f522e8827681324b2a69fc20fd",
     "https://cdn.jsdelivr.net/npm/highlight.js@11.3.1/es/languages/javascript.js": "f943819f4eaf55d511a3a3dd6bb64a58b9efc15603a9f22504caac39f7a35900",
@@ -1871,6 +1870,7 @@
     "https://deno.land/x/gustwind@v0.66.3/types.ts": "2a927ca54583e1c654ea6bd0fef5ccb59cd3bdd9a69a26466aab44e7088329aa",
     "https://deno.land/x/gustwind@v0.81.4/htmlisp/types.ts": "e8065d4c382944a1cb4049d364cf7d2666b98882f6969e08ec3c8d4ebdb4c3ff",
     "https://deno.land/x/gustwind@v0.81.4/types.ts": "79c4ecf909bd31c7b7ab637e63c0d0429b73af247804201dcde86ab894202686",
+    "https://deno.land/x/url_join@1.0.0/mod.ts": "d3c7007e3ab15594e54d5b90dce623b3e274a726e0cdf57858e7ecab77a0166c",
     "https://esm.sh/@twind/core@1.1.1": "43a5495548807b8eab7de24aec43d56773e70cbbc6c6dbe5b100b34e3878dfc8",
     "https://esm.sh/@twind/preset-autoprefix@1.0.5": "1bd9105f089e342a2874bfde723ecf27f155dc230b0d48dddfc551f30c26a99c",
     "https://esm.sh/@twind/preset-tailwind@1.1.1": "61de167ec8ffaeec9ef4c99f522d5aaf6694dc38182df77c18c18a5383447f3c",
