@@ -7,9 +7,9 @@
         "http://localhost:3000/",
         "http://localhost:3000/2025/",
         "http://localhost:3000/blog/",
-        "http://localhost:3000/schedule/",
-        "http://localhost:3000/speakers/",
-        "http://localhost:3000/workshops/",
+        "http://localhost:3000/2026/schedule/",
+        "http://localhost:3000/2026/speakers/",
+        "http://localhost:3000/2026/workshops/",
         "http://localhost:3000/for-speakers/",
         "http://localhost:3000/for-attendees/",
         "http://localhost:3000/contact/"
